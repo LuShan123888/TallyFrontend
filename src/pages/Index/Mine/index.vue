@@ -474,6 +474,7 @@ import ImageUploader from "@/components/ImageUploader";
 import BackgroundImage from "@/pages/Index/components/BackgroundImage";
 import TitleBar from "@/pages/Index/components/TitleBar";
 import draggable from "vuedraggable";
+import { markDemoSignedOut } from "@/demo/mockAdapter";
 
 export default {
   name: "Mine",
@@ -929,6 +930,7 @@ export default {
       }
     },
     signOut() {
+      markDemoSignedOut();
       this.$notify({
         title: "退出成功",
         message: null,

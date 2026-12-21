@@ -3,11 +3,20 @@ import Element from 'element-ui'
 import router from '@/router'
 import store from '@/store'
 import Global from "@/common/Global";
+import { isDemoMode, demoMockAdapter } from "@/demo/mockAdapter";
 
 axios.defaults.baseURL = Global.url.api;
 axios.defaults.headers.post['Content-Type'] = 'application/json;charset=UTF-8';
 axios.defaults.headers.put['Content-Type'] = 'application/json;charset=UTF-8';
 axios.defaults.headers.delete['Content-Type'] = 'application/x-www-form-urlencoded;charset=UTF-8';
+
+const defaultAdapter = axios.defaults.adapter;
+axios.defaults.adapter = (config) => {
+    if (isDemoMode()) {
+        return demoMockAdapter(config);
+    }
+    return defaultAdapter(config);
+};
 
 
 // 请求拦截器

@@ -61,6 +61,14 @@
                              v-text="'登录'"/>
                     </v-col>
                   </v-row>
+                  <v-row v-if="demoMode" class="mt-4" no-gutters>
+                    <v-col cols="12">
+                      <v-btn block class="rounded-lg" color="success" outlined @click="enterDemoMode">
+                        <v-icon left small>mdi-flask-outline</v-icon>
+                        一键进入 Demo 预览（无需后端）
+                      </v-btn>
+                    </v-col>
+                  </v-row>
                 </v-form>
               </v-col>
             </v-row>
@@ -127,6 +135,7 @@ import TitleBar from "@/pages/Index/components/TitleBar";
 import BackgroundImage from "@/pages/Index/components/BackgroundImage";
 import DarkButton from "@/components/DarkButton";
 import iFooter from "@/components/iFooter";
+import { isDemoMode, enableDemoMode, clearDemoSignedOut } from "@/demo/mockAdapter";
 
 export default {
   name: "SignIn",
@@ -156,11 +165,12 @@ export default {
         },
         password: {
           loading: false,
-          username: null,
+          username: isDemoMode() ? "DemoUser" : null,
           password: null,
           showPassword: false
         }
       },
+      demoMode: isDemoMode(),
       tab: null,
       rules: this.GLOBAL.rules,
       styles: {
@@ -176,6 +186,11 @@ export default {
     };
   },
   methods: {
+    enterDemoMode() {
+      enableDemoMode();
+      clearDemoSignedOut();
+      this.submitForm("demo");
+    },
     sendVerificationCode() {
       if (!this.$refs.phoneNumberTextField.validate(true)) return;
       this.form.phoneNumber.verificationCodeBtn.loading = true;
@@ -194,7 +209,10 @@ export default {
     submitForm(signInType) {
       let _this = this;
       let params = new URLSearchParams();
-      if (signInType === "phoneNumber") {
+      if (signInType === "demo") {
+        params.append("username", "DemoUser");
+        params.append("mode", "demo");
+      } else if (signInType === "phoneNumber") {
         if (!this.$refs.phoneNumberForm.validate()) return;
         params.append("username", this.form.phoneNumber.phoneNumber);
         params.append("password", this.form.phoneNumber.verificationCode);

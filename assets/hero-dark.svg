@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="tfD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051B1E"/>
+      <stop offset="55%" stop-color="#0B1325"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="tfGl" cx="24%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tfTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FCD34D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="24" fill="url(#tfD)"/>
+  <rect width="1200" height="400" rx="24" fill="url(#tfGl)"/>
+  <rect x="1" y="1" width="1198" height="398" rx="23" fill="none" stroke="#1E293B"/>
+
+  <g transform="translate(56, 62)">
+    <rect width="268" height="30" rx="15" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="134" y="20" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">VUE 2 · VUETIFY · ZERO-BACKEND DEMO</text>
+    <text x="0" y="92" fill="url(#tfTitle)" font-family="-apple-system,sans-serif" font-size="54" font-weight="800" letter-spacing="-1">TallyFrontend</text>
+    <text x="0" y="132" fill="#E2E8F0" font-family="-apple-system,sans-serif" font-size="21" font-weight="500">云记贝 — Full-Featured Personal Bookkeeping Web &amp; Mini Program</text>
+    <text x="0" y="164" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="15">Bills, multi-accounts, monthly budgets, interactive Chart.js analytics &amp; Admin console.</text>
+    <text x="0" y="188" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="15">Now with built-in Zero-Backend Demo Mode persisted locally in your browser.</text>
+    <g transform="translate(0, 224)">
+      <rect width="318" height="44" rx="12" fill="#0F172A" stroke="#34D399" stroke-opacity="0.45"/>
+      <text x="159" y="27" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="14" font-weight="600">Live Demo → https://tally.lushan.tech</text>
+    </g>
+  </g>
+
+  <!-- Right Ledger Dashboard Preview -->
+  <g transform="translate(650, 48)">
+    <rect width="494" height="304" rx="18" fill="#0F172A" stroke="#334155"/>
+    <text x="24" y="34" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="12" font-weight="700">DEMO SANDBOX · LOCALSTORAGE PERSISTED</text>
+    <line x1="24" y1="48" x2="470" y2="48" stroke="#1E293B"/>
+
+    <!-- Net Asset Card -->
+    <rect x="24" y="62" width="446" height="82" rx="12" fill="#064E3B" fill-opacity="0.42" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="42" y="88" fill="#A7F3D0" font-family="-apple-system,sans-serif" font-size="12">NET ASSETS · 净资产</text>
+    <text x="42" y="126" fill="#FFFFFF" font-family="ui-monospace,monospace" font-size="30" font-weight="800">¥47,658.70</text>
+    <text x="300" y="96" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="12">Income: +¥18,920.50</text>
+    <text x="300" y="120" fill="#FDA4AF" font-family="ui-monospace,monospace" font-size="12">Expense: -¥4,464.50</text>
+
+    <!-- Chart bars + mini bills -->
+    <rect x="24" y="160" width="214" height="122" rx="12" fill="#111827" stroke="#1E293B"/>
+    <text x="40" y="184" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="12" font-weight="600">MONTHLY TREND</text>
+    <rect x="44" y="232" width="22" height="34" rx="4" fill="#38BDF8"/>
+    <rect x="78" y="210" width="22" height="56" rx="4" fill="#34D399"/>
+    <rect x="112" y="220" width="22" height="46" rx="4" fill="#38BDF8"/>
+    <rect x="146" y="196" width="22" height="70" rx="4" fill="#10B981"/>
+    <rect x="180" y="218" width="22" height="48" rx="4" fill="#FBBF24"/>
+
+    <rect x="254" y="160" width="216" height="122" rx="12" fill="#111827" stroke="#1E293B"/>
+    <text x="270" y="184" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="12" font-weight="600">RECENT LEDGER</text>
+    <text x="270" y="210" fill="#E2E8F0" font-family="-apple-system,sans-serif" font-size="12.5">🍜 餐饮美食</text>
+    <text x="454" y="210" text-anchor="end" fill="#FDA4AF" font-family="ui-monospace,monospace" font-size="12">-¥38.50</text>
+    <text x="270" y="238" fill="#E2E8F0" font-family="-apple-system,sans-serif" font-size="12.5">☕ 咖啡茶饮</text>
+    <text x="454" y="238" text-anchor="end" fill="#FDA4AF" font-family="ui-monospace,monospace" font-size="12">-¥28.00</text>
+    <text x="270" y="266" fill="#E2E8F0" font-family="-apple-system,sans-serif" font-size="12.5">💰 工资薪金</text>
+    <text x="454" y="266" text-anchor="end" fill="#6EE7B7" font-family="ui-monospace,monospace" font-size="12">+¥18,500</text>
+  </g>
+</svg>

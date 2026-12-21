@@ -389,6 +389,7 @@
 <script>
 import BackgroundImage from "@/pages/Index/components/BackgroundImage";
 import TitleBar from "@/pages/Index/components/TitleBar";
+import { isDemoMode } from "@/demo/mockAdapter";
 
 export default {
   name: "Home",
@@ -784,6 +785,22 @@ export default {
           type: "error",
           duration: 2000,
         });
+      }
+      if (isImage && isLt2M && isDemoMode()) {
+        this.upload.loading = true;
+        setTimeout(() => {
+          this.handleAvatarSuccess({
+            data: {
+              amount: 42.5,
+              outAccountId: 2,
+              billDate: new Date().Format("yyyy-MM-dd"),
+              description: "OCR 演示识别：咖啡与轻食",
+              billTypeId: 102,
+              billTypeVO: { id: 102, parentId: 100 }
+            }
+          });
+        }, 400);
+        return false;
       }
       this.upload.loading = true;
       return isImage && isLt2M;

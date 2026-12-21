@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="tfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="55%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="tfAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#tfBg)" stroke="#1E293B" stroke-width="4"/>
+  <!-- Wallet card body -->
+  <rect x="48" y="68" width="160" height="120" rx="24" fill="#0F172A" stroke="url(#tfAccent)" stroke-width="7"/>
+  <!-- Wallet clasp -->
+  <rect x="148" y="106" width="60" height="44" rx="14" fill="url(#tfAccent)"/>
+  <circle cx="170" cy="128" r="8" fill="#0F172A"/>
+  <!-- Trend sparkline inside ledger -->
+  <path d="M72 150 L96 124 L116 138 L136 104" fill="none" stroke="#34D399" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="136" cy="104" r="6" fill="#FBBF24"/>
+</svg>

@@ -13,6 +13,7 @@
 import Navbar from "@/pages/Index/components/NavBar";
 import AppBar from "@/pages/Index/components/AppBar";
 import IFooter from "@/components/iFooter";
+import { ensureDemoSession } from "@/demo/mockAdapter";
 
 export default {
   name: "Index",
@@ -48,8 +49,11 @@ export default {
   },
   mounted() {
     let _this = this;
+    ensureDemoSession(this.$store);
     if (this.$store.getters.getToken) {
-      this.$router.push({name: "Home"});
+      if (this.$route.path === "/") {
+        this.$router.push({name: "Home"});
+      }
       this.axios.get("/user/getUserInfo").then((response) => {
         _this.$store.commit("setUserInfo", response.data.data);
       });
